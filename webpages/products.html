@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cửa Hàng Sản Phẩm | G-Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/catalog.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <a href="../index.html" class="logo"><i class="fa-solid fa-gamepad"></i> G-MARKET</a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="../index.html">Trang chủ</a>
+        <a href="products.html" class="active">Sản phẩm</a>
+        <a href="new.html">Tin tức</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="user-actions">
+        <a href="cart.html" class="cart-btn"><i class="fa-solid fa-cart-shopping"></i><span class="cart-count" id="cartCount">0</span></a>
+        <a href="login.html" class="btn btn-outline" id="authLink">Đăng nhập / Đăng ký</a>
+        <button type="button" class="user-name" id="userName" hidden></button>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Đổi giao diện"></button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <h1>Danh Sách Sản Phẩm &amp; Thiết Bị</h1>
+      <p class="text-muted">Khám phá vật phẩm game và phụ kiện dành cho game thủ.</p>
+    </section>
+    <div class="filter-bar">
+      <button type="button" class="filter-btn active" data-category="All">Tất cả</button>
+      <button type="button" class="filter-btn" data-category="Thẻ Game">Thẻ Game</button>
+      <button type="button" class="filter-btn" data-category="Gaming Gear">Gaming Gear</button>
+      <button type="button" class="filter-btn" data-category="Vật Phẩm">Vật Phẩm</button>
+    </div>
+    <p class="api-status" id="apiStatus" aria-live="polite">Đang tải thêm thiết bị gaming từ DummyJSON...</p>
+    <div class="product-grid product-list" id="fullProductGrid"></div>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/catalog.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

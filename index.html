@@ -12,8 +12,9 @@
         href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Roboto:wght@400;500;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <!-- chu thich -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
 </head>
 
 <body>
@@ -32,17 +33,19 @@
 
             <nav class="nav-menu" id="navMenu">
                 <a href="index.html" class="active">Trang chủ</a>
-                <a href="products.html">Sản phẩm</a>
-                <a href="#">Tin tức</a>
-                <a href="#">Liên hệ</a>
+                <a href="webpages/products.html">Sản phẩm</a>
+                <a href="webpages/new.html">Tin tức</a>
+                <a href="webpages/contact.html">Liên hệ</a>
             </nav>
 
             <div class="user-actions">
-                <a href="cart.html" class="cart-btn">
+                <a href="webpages/cart.html" class="cart-btn">
                     <i class="fa-solid fa-cart-shopping"></i>
                     <span class="cart-count" id="cartCount">0</span>
                 </a>
-                <a href="login.html" class="btn btn-outline" id="authBtn">Đăng nhập</a>
+                <a href="webpages/login.html" class="btn btn-outline" id="authLink">Đăng nhập / Đăng ký</a>
+                <button type="button" class="user-name" id="userName" hidden></button>
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Đổi giao diện"></button>
                 <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
             </div>
         </div>
@@ -58,7 +61,7 @@
                 </p>
                 <div class="hero-btns">
                     <a href="#featured-products" class="btn btn-primary">Khám phá ngay</a>
-                    <a href="register.html" class="btn btn-outline">Tạo tài khoản</a>
+                    <a href="webpages/login.html#register" class="btn btn-outline">Tạo tài khoản</a>
                 </div>
             </div>
         </div>
@@ -94,7 +97,8 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
-                <a href="products.html" class="view-more">Xem tất cả <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="webpages/products.html" class="view-more">Xem tất cả <i
+                        class="fa-solid fa-arrow-right"></i></a>
             </div>
 
             <!-- Container render sản phẩm bằng JS -->
@@ -117,7 +121,7 @@
                 <h4>Liên Kết Nhanh</h4>
                 <ul>
                     <li><a href="index.html">Trang chủ</a></li>
-                    <li><a href="products.html">Cửa hàng</a></li>
+                    <li><a href="webpages/products.html">Cửa hàng</a></li>
                     <li><a href="#">Điều khoản dịch vụ</a></li>
                     <li><a href="#">Bảo mật thông tin</a></li>
                 </ul>
@@ -144,7 +148,11 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/catalog.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
 </body>
 
 </html>

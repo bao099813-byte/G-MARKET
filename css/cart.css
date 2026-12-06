@@ -1,0 +1,135 @@
+.cart-page {
+  padding: 40px 0;
+}
+
+.cart-page > h1 {
+  margin-bottom: 30px;
+  color: var(--primary);
+  font-family: 'Orbitron', sans-serif;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  gap: 24px;
+}
+
+.cart-item,
+.cart-summary {
+  padding: 18px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 14px;
+}
+
+.cart-item > img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h2 {
+  margin-bottom: 4px;
+  font-size: 1rem;
+}
+
+.cart-item-info .product-price {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quantity-controls button,
+.quantity-controls input {
+  min-width: 34px;
+  padding: 6px;
+  color: var(--text-color);
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  text-align: center;
+}
+
+.quantity-controls input {
+  width: 58px;
+}
+
+.quantity-controls .remove-item {
+  margin-left: 8px;
+  color: #ef4444;
+  cursor: pointer;
+}
+
+.cart-subtotal,
+.cart-summary strong {
+  color: var(--primary);
+}
+
+.cart-summary {
+  height: fit-content;
+}
+
+.cart-summary h2 {
+  margin-bottom: 18px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+}
+
+.cart-summary p {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.cart-summary .btn {
+  width: 100%;
+}
+
+.empty-cart {
+  padding: 60px 0;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.empty-cart > i {
+  margin-bottom: 15px;
+  color: var(--primary);
+  font-size: 4rem;
+}
+
+.empty-cart p {
+  margin: 10px 0 20px;
+}
+
+@media (max-width: 768px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-item {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .cart-subtotal {
+    margin-left: auto;
+  }
+}

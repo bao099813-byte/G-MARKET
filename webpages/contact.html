@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ | G-Market</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/content.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="../index.html" class="logo"><i class="fa-solid fa-gamepad"></i> G-MARKET</a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="../index.html">Trang chủ</a>
+                <a href="products.html">Sản phẩm</a>
+                <a href="new.html">Tin tức</a>
+                <a href="contact.html" class="active">Liên hệ</a>
+            </nav>
+            <div class="user-actions">
+                <a href="cart.html" class="cart-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <a href="login.html" class="btn btn-outline" id="authLink">Đăng nhập / Đăng ký</a>
+                <button type="button" class="user-name" id="userName" hidden></button>
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Đổi giao diện"></button>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG LIÊN HỆ -->
+    <main class="container contact-page">
+        <h1 class="page-title">Liên Hệ Với G-Market</h1>
+        <div class="contact-grid">
+            <section class="contact-card">
+                <h2>Thông Tin Hỗ Trợ</h2>
+                <p class="contact-intro">Bạn cần tư vấn về mã thẻ game, vật phẩm hay gặp sự cố giao dịch? Đội ngũ G-Market luôn sẵn sàng hỗ trợ.</p>
+                <div class="contact-detail">
+                    <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <p><span>Điện thoại / Hotline</span><strong>0933511118</strong></p>
+                </div>
+                <div class="contact-detail">
+                    <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <p><span>Email hỗ trợ</span><strong>bo134@gmail.com</strong></p>
+                </div>
+                <div class="contact-detail">
+                    <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <p><span>Địa chỉ văn phòng</span><strong>Hồ Chí Minh, Việt Nam</strong></p>
+                </div>
+            </section>
+
+            <section class="contact-card">
+                <h2>Gửi Tin Nhắn Cho Chúng Tôi</h2>
+                <form id="contactForm">
+                    <label class="contact-field">Họ và tên
+                        <input type="text" id="cName" required placeholder="Nhập họ tên...">
+                    </label>
+                    <label class="contact-field">Email liên hệ
+                        <input type="email" id="cEmail" required placeholder="nhapemail@gmail.com">
+                    </label>
+                    <label class="contact-field">Nội dung tin nhắn
+                        <textarea id="cMessage" rows="4" required placeholder="Nhập nội dung bạn cần hỗ trợ..."></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary contact-submit">Gửi Yêu Cầu Hỗ Trợ</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 G-Market. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/catalog.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+
+</html>
